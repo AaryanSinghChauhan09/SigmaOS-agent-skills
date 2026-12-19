@@ -1,6 +1,6 @@
 ---
 name: sigmaos-agent-skills-maintenance
-description: Maintain SigmaOS-agent-skills (sigmaos): Agent skills registry — install/list/remove SKILL.md packs.
+description: "Maintain SigmaOS-agent-skills (sigmaos): Agent skills registry — install/list/remove SKILL.md packs."
 ---
 
 # SigmaOS-agent-skills Maintenance & Parity Skill
