@@ -3,7 +3,7 @@
 - **Description:** Agent skills registry — install/list/remove SKILL.md packs.
 - **Kind:** cli_tool
 - **Language:** Shell · **Maturity:** Stable
-- **Implementation:** Shell tool(s): `sigmaos-agent-skills`
+- **Implementation:** shell tool(s): `sigmaos-agent-skills`
 - **Tests:** `tests/` present
 - **Provides:** `agent_skills_registry`
 
