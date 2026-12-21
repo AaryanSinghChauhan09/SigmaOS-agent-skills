@@ -4,7 +4,7 @@ Agent skills registry — install/list/remove SKILL.md packs.
 
 ## Overview
 
-`SigmaOS-agent-skills` is a SigmaOS component repository. It follows the fleet-wide
+`SigmaOS-agent-skills` — Agent skills registry — install/list/remove SKILL.md packs. It follows the fleet-wide
 engineering principles: single responsibility, fail-fast errors, secure
 defaults, AAA-tested code, and SigmaOS identity only.
 
