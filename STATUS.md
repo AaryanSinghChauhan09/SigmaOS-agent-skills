@@ -15,7 +15,7 @@
 
 ## Contract
 
-- Provides:  agent_skills_registry
+- Provides:  `agent_skills_registry`
 - Depends on:  
 - Interconnect hook: `tools-sigmaos.sh`
 
